@@ -8,7 +8,6 @@ metadata:
   skill-id: VEN-FEC-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # call-debrief
 
 ## Especialista e contexto

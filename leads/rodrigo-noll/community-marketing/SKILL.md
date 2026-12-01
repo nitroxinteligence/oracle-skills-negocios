@@ -8,7 +8,6 @@ metadata:
   skill-id: LEA-REL-03
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # community-marketing
 
 ## Especialista e contexto

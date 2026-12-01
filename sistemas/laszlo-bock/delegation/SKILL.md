@@ -8,7 +8,6 @@ metadata:
   skill-id: SIS-PES-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # delegation
 
 ## Especialista e contexto

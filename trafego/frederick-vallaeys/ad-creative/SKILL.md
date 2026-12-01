@@ -8,7 +8,6 @@ metadata:
   skill-id: TRF-MID-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ad-creative
 
 ## Especialista e contexto

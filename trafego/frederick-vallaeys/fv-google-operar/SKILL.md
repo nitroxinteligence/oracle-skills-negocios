@@ -10,7 +10,6 @@ metadata:
   autoria: "engenharia original; inspiração conceitual atribuída"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # Google Ads — alterações pela API sob aprovação
 
 ## Entrada

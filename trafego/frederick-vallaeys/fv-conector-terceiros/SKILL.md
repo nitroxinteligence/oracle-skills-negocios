@@ -10,7 +10,6 @@ metadata:
   autoria: "engenharia original; inspiração conceitual atribuída"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # Conectores de tráfego — avaliação e conexão opcional
 
 ## Entrada

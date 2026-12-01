@@ -10,7 +10,6 @@ metadata:
   autoria: "engenharia original; inspiração conceitual atribuída"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # Mensuração e qualidade de dados
 
 ## Entrada

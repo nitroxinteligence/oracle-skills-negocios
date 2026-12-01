@@ -8,7 +8,6 @@ metadata:
   skill-id: SIS-PRO-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # sop-writer
 
 ## Especialista e contexto

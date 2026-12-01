@@ -8,7 +8,6 @@ metadata:
   skill-id: SIS-PRO-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # weekly-review
 
 ## Especialista e contexto

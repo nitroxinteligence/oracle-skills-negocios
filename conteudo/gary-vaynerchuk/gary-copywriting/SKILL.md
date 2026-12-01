@@ -9,7 +9,6 @@ metadata:
   versao: "1.0.0"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # Copy editorial com voz própria
 
 ## Escopo e autoria

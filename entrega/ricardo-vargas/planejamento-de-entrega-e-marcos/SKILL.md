@@ -8,7 +8,6 @@ metadata:
   skill-id: ENT-PRJ-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # planejamento-de-entrega-e-marcos
 
 ## Especialista e contexto

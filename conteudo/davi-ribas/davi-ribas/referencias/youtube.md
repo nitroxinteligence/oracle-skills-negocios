@@ -1,0 +1,182 @@
+---
+id: "dr-referencias-youtube"
+type: "index"
+status: "active"
+area: "marca"
+created: "2026-10-21"
+updated: "2026-10-21"
+sensitivity: "internal"
+sources: []
+confidence: "medium"
+review_after: null
+---
+# Youtube: fontes audiovisuais
+
+164 publicações. Os estados de busca distinguem texto utilizável, quarentena e captura vazia.
+
+- **Como usar pertencimento para vender** | yt:-P1qiGInN5o | indexed
+- **Hora Idealista #1: A verdade sobre a campanha do Pablo Marçal (análise técnica)** | yt:0yIw87fC_8s | indexed
+- **EU GANHEI NA LOTERIA E APÓS FIZ ISSO** | yt:10xqsQgAQx0 | indexed
+- **COMO VIRALIZAR EM 2024** | yt:1E7533Y8h6c | indexed
+- **FAÇA SUA AUDIÊNCIA ANDAR CONTIGO** | yt:1c-M-Iuc_cs | indexed
+- **Hora Idealista #39: Como ter conteúdo infinito** | yt:1c8maLmeo_8 | indexed
+- **COMO ENCONTRAR SUA PERSONA** | yt:1x3V513riFY | indexed
+- **Só assim você se torna autêntico** | yt:2FUP2WKaaz8 | indexed
+- **TER CLIENTE É O MAIOR ERRO DE UMA EMPRESA** | yt:2bVkKvmvSwk | indexed
+- **COMO DITADOS POPULARES AUMENTAM A TAXA DE CONVERSÃO** | yt:2orqwZg6s0E | indexed
+- **COMO ATRAIR PESSOAS PARECIDAS COM VOCÊ** | yt:3RUROpzuaMM | indexed
+- **Nosso manifesto.** | yt:4FGE3UNmxCY | indexed
+- **VENDENDO MENOS DO QUE DESEJADO? ASSISTA ISSO.** | yt:4WQJC6j13UE | indexed
+- **COMO CRIAR UM MOVIMENTO E DOUTRINAR UMA TRIBO** | yt:4enmJpzDezI | indexed
+- **COMO ATRAIO SEGUIDORES COMPRADORES** | yt:4ofpb7IoleI | indexed
+- **POR ISSO QUE MOVIMENTOS DÃO CERTO** | yt:51r4PaZn7Vg | indexed
+- **UM MILHÃO COM A ESTRATÉGIA DO CACHIMBO** | yt:54FBcNv36-Q | indexed
+- **Análise de Negócio | Hora Idealista #45** | yt:5979Og1EEqg | indexed_with_caveats
+- **Como criar um MOVIMENTO** | yt:5StqFVD-GMM | indexed
+- **É NESTA ETAPA QUE OS LANÇAMENTOS DÃO ERRADO** | yt:5qRyNBXPWFU | indexed
+- **O SEGREDO DOS PRODUTOS QUE VENDEM TODO DIA** | yt:5y3WGAi7h08 | indexed
+- **VOCÊ NÃO TRABALHA POR AMOR POR COM DESSA MENTIRA** | yt:6mQAoCQcsB8 | indexed
+- **TRETA AO VIVO COM DAVI RIBAS 😱🔥** | yt:6pPGR5FvH84 | indexed
+- **O DEBATE - EP 03 | Websérie - A Onda Invisível** | yt:6uV0GUQgulo | indexed
+- **A ÁGUA MOLE QUE VOCÊ DEVERIA BEBER PRA VENDER MAIS** | yt:6um5AvfroS0 | indexed
+- **Como criar um movimento** | yt:8YG8WSaQaeo | indexed
+- **É ISSO QUE UNE AS MASSAS CONTRA ALGUÉM** | yt:9_uLUbv8qsM | indexed
+- **COMO MEUS HATERS VENDEM PRA MIM** | yt:9brzktirkZo | indexed
+- **ELE DESCOBRIU A ESTRATÉGIA DOS MOVIMENTOS 😱** | yt:9gx2u3ZoMQw | indexed
+- **A CRISE DOS LANÇAMENTOS COMEÇOU NESTE ERRO 😭🤡** | yt:A-gzKfnHTCw | indexed
+- **Como viralizar hoje em dia** | yt:AV8xr-sDyQs | indexed
+- **Hora Idealista #3: Como construir um discurso para atrair os clientes certos** | yt:BiSuXk5Js1g | indexed
+- **TE ENGANARAM! A VERDADE SOBRE ARQUÉTIPOS** | yt:BnGTR-5nNMc | indexed
+- **COMO EU PROSPECTO NO ORGÂNICO** | yt:BzoABRceMuE | indexed
+- **A NOVA ERA PRODUTOS DE 7 DÍGITOS** | yt:ClDGXQ4BTz8 | indexed
+- **A verdade por trás do posicionamentos do grandes players** | yt:Cq9XwCvBAj4 | indexed
+- **RODAR TRÁFEGO PARA CASAS DE APOSTAS E CASSINOS? - UMA ANÁLISE SOCIOLÓGICA** | yt:Cs4_uajl5vw | indexed
+- **Como criar e liderar seu Movimento para escalar no Digital | Hora Idealista #41** | yt:D-bLyufBKss | indexed
+- **O INIMIGO DE TODAS AS EMPRESAS BRASILEIRAS 😈😱** | yt:DhioPQA8EQ8 | indexed
+- **POR ISSO VOCÊ ESTÁ FATURANDO POUCO** | yt:Dhoigkc6Wn8 | indexed
+- **Hora Idealista #32: Como vender mais** | yt:Drd3sHpSRFg | indexed
+- **Ele Gerou Mais De R$50 Milhões Com O Marketing Ideológico | Davi Ribas - Kiwicast #200** | yt:EPkIG3ZdD_Y | indexed
+- **A ESTRATÉGIA DA IGREJA CATÓLICA** | yt:ERhLhEHJM-w | indexed
+- **A ENCOMENDA - EP 01 | Websérie - A Onda Invisível** | yt:EkIaPFPPOis | indexed
+- **VOCÊ FARIA ISSO 👼❌** | yt:FDPI96AVqRU | indexed
+- **ELES SÃO ODIADOS, MAS GANHAM MAIS DINHEIRO QUE VOCÊ** | yt:GojXcvhtwkQ | indexed
+- **O maior erro de quem viraliza sem vender** | yt:H08odrIw82M | indexed
+- **ELES TE ENGANARAM COM PLR** | yt:H1b-kz7yEZY | indexed
+- **Live Autoridade Imediata [24/07**] | yt:HM9z-CLSP5E | indexed
+- **As tendências do marketing para os próximos 10 anos** | yt:HWfQa9s5R9k | indexed
+- **Reagindo a Golpista dos Joguinhos | Hora Idealista #49** | yt:HXkYTJLgkOA | indexed
+- **É ISSO QUE ESTÃO ENSINANDO NAS ESCOLAS??** | yt:H_B125Syxb8 | indexed
+- **Como eu vendo todo dia** | yt:HrufScd9ltk | indexed
+- **Qual o real sentido da vida e dos negócios?** | yt:Hy2xDT-OzlU | indexed
+- **ESTRATÉGIA QUE FAZ VOCÊ FRACASSAR** | yt:ITFR0vsxlzk | indexed
+- **COMO SER MAGNÉTICO** | yt:InzVfVkYYHM | indexed
+- **ANITTA ME CANCELOU NO TWITTER** | yt:K3Sf4UeDmq0 | indexed
+- **O maior erro que CNPJs cometem na hora de escalar** | yt:K9olZtYx1Ig | indexed
+- **Qual o nível da sua empresa agora?** | yt:KxuKH-3BnmY | indexed
+- **Hora Idealista #10: O passo a passo para vender mais** | yt:KxxuVivR2dI | indexed
+- **Os 12 mais importantes leads de Jesus** | yt:MOoEao4ghQo | indexed
+- **Hora Idealista #36 Consultoria ao vivo** | yt:Mo7Lt83cQpg | indexed
+- **O FUTURO DAS VENDAS NO BRASIL** | yt:Mq99yV-oU6k | indexed
+- **Hora Idealista #11: A forma mais simples (e poderosa) de produzir conteúdo** | yt:OLjtnHHt6nY | indexed
+- **A Ferramenta Mais Poderosa do Marketing Ideológico** | yt:O_HHbJjNogw | indexed
+- **COMO SE CONECTAR COM SEU PÚBLICO** | yt:Pp35XRpV-p4 | indexed
+- **ESTAMOS  VIVENDO EM UMA SIMULAÇÃO** | yt:PyH2BuBdGbI | indexed
+- **Como criar uma Grande Revolução | Hora Idealista #46** | yt:Q-MZFvB78yk | indexed
+- **Hora Idealista #34: Como criar um Movimento em qualquer nicho** | yt:Q9XVYB1CCbw | indexed
+- **Hora Idealista #12: PROPÓSITO | Como compreender o propósito do seu negócio.** | yt:QIreF9tGbxM | indexed
+- **ETER Ao Vivo | 001- A Década do Brasil, Tecnofeudalismo e Criatividade** | yt:R5JJeWzcjPE | indexed_with_caveats
+- **EXPOSED: os marketeiros estão mentindo pra você** | yt:RFxXgX3iPAY | indexed
+- **Hora Idealista #37 O segredo para criar um Movimento** | yt:RovDoH5n1gY | indexed
+- **Replay: O Fim do Conteúdo** | yt:SY1vOmR7RHo | indexed_with_caveats
+- **Hora Idealista #30: O principal erro que te impede de vender mais** | yt:SokdIzRRETY | indexed
+- **Cancelamento Estratégico: como transformar seus haters em vendas** | yt:TdznIiSEq1w | indexed
+- **A verdade INDIGESTA sobre os CASSINOS ONLINE | Casas de Aposta** | yt:UIhu9IZyYdk | indexed
+- **TRÁFEGO PAGO VAI TE DEIXAR POBRE** | yt:UnYl0cAi4zk | indexed
+- **De qual lado você está?** | yt:Uv34oLQfA_g | indexed
+- **Como se diferenciar e sair da bolha do seu nicho | Hora Idealista #50** | yt:V-7KvMZFwUM | indexed
+- **Hora Idealista #38 Como se posicionar como líder** | yt:Wb1Tfewn7kI | indexed
+- **COMO VIRALIZAR EM 2024 (revelei meus bastidores!)** | yt:Wqxd7vk3eHc | indexed
+- **Líder de Movimento - O Herói do Cotidiano** | yt:XAGe8XcW3AE | indexed
+- **CUIDADO COM O QUE ESTÃO TE FAZENDO PENSAR 😳** | yt:XdL2frrO4TI | indexed
+- **INFLUÊNCIA E PERSUASÃO SOCIOLÓGICA** | yt:Xp7EkQZqPfo | indexed
+- **DAVI RIBAS: O segredo dos movimentos que constroem milhões em lucro - Papito Talks #061** | yt:Y2BQSvMeJ80 | indexed
+- **Hora Idealista #9: Como postar Stories que criam comunidade e vendem** | yt:Y6LNFwfF84g | indexed
+- **ETER SUMMIT – Dia 01 – Edição #001** | yt:ZL4HgFebP0Y | indexed
+- **RITUAIS PRA VENDER MAIS ❌😈** | yt:Zbs4OK6lNXc | indexed
+- **DEUS NOS DEU A INTERNET 🙏🙏** | yt:Zj5MOX5-MC4 | indexed
+- **SEU CLIENTE NÃO TÁ NEM AÍ PRA VOCÊ PORQUE…** | yt:Zk5u0t2BcNs | indexed
+- **COMO VENDER PARA PESSOAS RICAS** | yt:ZmD5_zggT04 | indexed
+- **COMO CRIAR UM POSICIONAMENTO ÚNICO E AUTÊNTICO** | yt:ZvZ0ZypzGRw | indexed
+- **É ASSIM QUE A APPLE E A IGREJA CATÓLICA FAZEM SEUS FIÉIS PASSAREM O CARTÃO: O MÉTODO DAS RELIGIÕES** | yt:ZxkcivZPQZk | indexed
+- **Hora Idealista #13: Como atingir os R$ 100mil de faturamento mensal com Criação de Movimento** | yt:_ClAoeh8LGo | indexed
+- **AQUEÇA O SEU LEAD DESSE JEITO PARA VENDER SEM ESFORÇO!** | yt:_KyChV9dSbM | indexed
+- **APPLE DEIXOU DE VENDER CELULAR** | yt:_iQ-TR-vhNE | indexed
+- **Atração de Clientes com Alta Recorrência** | yt:aE-EZRiSDuM | indexed
+- **Você fez pesquisa de público a vida inteira da forma errada…** | yt:aHdMiB3wiwo | indexed
+- **ETER Ao Vivo | 006** | yt:ayZck963Vg4 | indexed
+- **Hora Idealista #4: Como atrair os clientes certos? (Análise de Perfil)** | yt:b05XygmRUbw | indexed
+- **Não existe concorrência.** | yt:bOUunXV4mjs | indexed
+- **Hora Idealista #5: Como construir uma MARCA PESSOAL autêntica? E o que Diabos é AUTENTICIDADE?** | yt:bRBHbN8cLl0 | indexed
+- **FAMOSOS GOSTAM DOS HATERS POR ISSO** | yt:caP6JrIxPTY | indexed
+- **A ESTRATÉGIA QUE DEU ERRADO** | yt:cgd91g1b8U4 | indexed
+- **O ÚNICO VÍDEO QUE VOCÊ PRECISA VER HOJE** | yt:cq8UwjzdL1o | indexed
+- **ARQUÉTIPOS PELA ÓTICA DO MARKETING IDEOLÓGICO | Aula Avançada** | yt:dPdZBBFWnKo | indexed
+- **COMO GANHAR UMA ELEIÇÃO** | yt:dxn9lBuuzPU | indexed
+- **O MOTIVO DA SUA AUTOESTIMA BAIXA** | yt:eL31DOEOQRw | indexed
+- **A Crise na Cultura e a Personalidade dos Líderes** | yt:ebJ8b_wyAvg | indexed
+- **COMO GOVERNOS MANIPULAM O POVO** | yt:fJSfB31TAgg | indexed
+- **Será o fim do marketing digital? (Davi Ribas)** | yt:fltvaSReQEI | indexed
+- **Como iniciar um vídeo viral #empreendedorismo #marketingdigital #marketing** | yt:gOE5-jqrLtA | indexed
+- **POR ISSO QUE VOCÊ NÃO VENDE** | yt:gmey20iUsoQ | indexed
+- **O ERRO que impede você de virar Referência | Hora Idealista #48** | yt:grLqIbcXC9o | indexed
+- **SERÁ MESMO QUE VOCÊ AMA O QUE FAZ?** | yt:gs-AuzbZzZE | indexed
+- **O SEGREDO DE TODO PERFIL DE SUCESSO** | yt:hK6GPnLGTSU | indexed
+- **O Tecnofeudalismo e a Semiótica dos Algoritmos  - ETER Ao Vivo | 003** | yt:iJ2eop4cnSE | indexed
+- **VOCÊ É UM BIFE SEM TEMPERO (e eis aqui a solução)** | yt:iVQkAA5HG90 | indexed
+- **Por isso que você não sabe criar conteúdo** | yt:kDC3QGrmVy8 | indexed
+- **TIKTOK ESTÁ MANIPULANDO NOSSO PAÍS 😳** | yt:kcidm3mzZWg | indexed
+- **A Teoria das Bolhas e uma introdução à Autoralidade - ETER Ao Vivo | 004** | yt:kkHiSoHty98 | indexed
+- **COMO TER CLIENTES VITALÍCIOS** | yt:kr6aYGee5qE | indexed
+- **O CONTEÚDO QUE NÃO TE ENTREGAM NO MASTERMIND DE 100K/ANO** | yt:ksWWxtmAaQk | indexed
+- **Você não quer ficar rico** | yt:kxhZmRHCfmo | indexed
+- **Hora Idealista #35 Coragem de não agradar** | yt:lL086pJMXEQ | indexed
+- **ISSO TEM FEITO AS PESSOAS ENGORDAREM MAIS** | yt:lqShchiK9us | indexed
+- **MICRONARRATIVA É O QUE VAI TE FAZER SER O 1º NA CABEÇA DO SEU CLIENTE** | yt:m92wOHOcIpw | indexed
+- **COMO ENCONTRAR SEU PROPÓSITO** | yt:mb_x5SHC0WA | indexed
+- **Qual crença é a mais marcante do seu movimento?** | yt:mlcVAR2SwqQ | indexed
+- **O SEGREDO PARA ESCALAR SEU NEGÓCIO DIGITAL (Masterclass Secreta)** | yt:mwVbNDa-FhI | indexed
+- **COMO NÃO TER CONCORRÊNCIA** | yt:ocNdzovSh6Y | indexed
+- **OS PILARES DA DOUTRINAÇÃO DAS COMUNIDADES RELIGIOSAS - É ASSIM QUE TE FAZEM PAGAR O DÍZIMO TODO MÊS!** | yt:okVIjOD7uKc | indexed
+- **VENDER PRODUTOS ESTÁ FALINDO EMPRESAS** | yt:p0UPsQTtszY | indexed
+- **ETER Ao Vivo | 002 - As Vantagens Injustas do Brasil entre 2027 a 2034** | yt:pGX8-7p60XI | indexed
+- **Atrair o público certo é uma tortura para o Idealista** | yt:pgg6WUG_ZC0 | indexed
+- **DE QUE LADO VOCÊ ESTÁ? 👀** | yt:phjbXiL_deA | indexed
+- **ROI não deve ser o foco principal em um lançamento…** | yt:q98PbiQEhDg | indexed
+- **PERSUASÃO NÃO É SOBRE ORATÓRIA, É SOBRE RETÓRICA** | yt:qd0RDcD1OWo | indexed
+- **A ESTRATÉGIA DA NIKE E APPLE FOI REVELADA** | yt:qn4QGbpV7Fo | indexed
+- **COMO ATRAIR SEGUIDORES QUE COMPRAM** | yt:rergs2cb03E | indexed
+- **É por isso que você vende menos do que poderia 👀🔥** | yt:rgLyJjhxSdc | indexed
+- **QUAL É O SISTEMA DE CRENÇAS DA SUA AUDIÊNCIA?** | yt:s0lVG3kKybE | indexed
+- **Quer se posicionar melhor? Então este vídeo é pra você** | yt:sA0ocayfVRw | indexed
+- **O SEGREDO DOS MEUS FUNIS** | yt:snDdP5xav1s | indexed
+- **Hora Idealista #6: Pitch de vendas de alta conversão em 3 passos (O pitch de R$10M)** | yt:uIhoonGdXEU | indexed
+- **Verdades que nenhum vendedor de curso quer te dizer porque tem medo de te perder.** | yt:uchpAzTvaFI | indexed
+- **Vídeo proibido sobre magia e vendas ❌⚠️** | yt:uhkCy07yDMc | indexed
+- **Hora Idealista #31: Análise de Comunicação - Último Lançamento do Thiago Finch** | yt:v6LlxPNRK5M | indexed
+- **A verdade sombria da morte do Duolingo | Hora Idealista #51** | yt:vN1qlEv8yBQ | indexed_with_caveats
+- **ELE VENDEU SUA VIDA E PERDEU TUDO** | yt:vnheobXXvwA | indexed
+- **A Arte de Engajar Multidões - Davi Ribas** | yt:vybEx4_sZ2s | indexed
+- **Como construir e monetizar sua Marca Autoral - ETER Ao Vivo | 005** | yt:w6rXI2nLtVk | indexed
+- **Ads Cast #24 - Davi Ribas (Criação de movimentos)** | yt:w9ZcuLWTVSM | indexed
+- **Qual caminho você escolheria?** | yt:wNEkEbolumc | indexed
+- **Hora Idealista #2: Os 4 níveis de Comunicação** | yt:we8SIgbI2fA | indexed
+- **MOVIMENTO PRA VENDER BAIXO TICKET** | yt:ws2kFRBwW_c | indexed
+- **Como construir um posicionamento magnético** | yt:wxF8gdly5OI | indexed
+- **A 4ª Onda do Marketing Digital: Movimento!–Especialista: Davi Ribas** | yt:xABBcZGLEcw | indexed
+- **MERCENÁRIOS NO BRASIL 😱⚠️** | yt:xRiu20scMZ4 | indexed
+- **A verdade sobre a Dieta da Selva | Hora Idealista #47** | yt:yYWfjmMFu8w | indexed
+- **É ASSIM QUE O BOLSONARO VAI SER ELEITO DE NOVO!** | yt:ytzt8hsh9OM | indexed
+- **QUEM ESTÁ BANCANDO SEU SONHO?** | yt:zhRaetDEasw | indexed
+- **A CAPITAL - EP 02 | Websérie - A Onda Invisível** | yt:znnM_sJwsqk | indexed
+
+**indice** · **indice**

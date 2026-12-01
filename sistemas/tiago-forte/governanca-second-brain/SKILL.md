@@ -8,7 +8,6 @@ metadata:
   skill-id: SIS-TEC-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # governanca-second-brain
 
 ## Especialista e contexto

@@ -8,7 +8,6 @@ metadata:
   skill-id: VEN-NEG-03
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # negotiation
 
 ## Especialista e contexto

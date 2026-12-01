@@ -8,7 +8,6 @@ metadata:
   skill-id: LEA-REL-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # emails
 
 ## Especialista e contexto

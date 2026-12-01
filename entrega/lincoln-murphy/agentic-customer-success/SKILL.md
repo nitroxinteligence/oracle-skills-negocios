@@ -8,7 +8,6 @@ metadata:
   skill-id: ENT-CS-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # agentic-customer-success
 
 ## Especialista e contexto

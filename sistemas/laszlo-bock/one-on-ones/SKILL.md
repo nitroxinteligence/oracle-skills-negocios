@@ -8,7 +8,6 @@ metadata:
   skill-id: SIS-PES-03
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # one-on-ones
 
 ## Especialista e contexto

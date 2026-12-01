@@ -8,7 +8,6 @@ metadata:
   skill-id: CNV-FUN-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # ab-testing
 
 ## Especialista e contexto

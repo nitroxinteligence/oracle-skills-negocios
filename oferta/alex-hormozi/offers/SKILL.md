@@ -8,7 +8,6 @@ metadata:
   skill-id: OFE-EST-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # offers
 
 ## Especialista e contexto

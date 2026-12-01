@@ -8,7 +8,6 @@ metadata:
   skill-id: OFE-PRC-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # pricing
 
 ## Especialista e contexto

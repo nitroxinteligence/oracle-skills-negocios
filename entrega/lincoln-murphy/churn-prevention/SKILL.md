@@ -8,7 +8,6 @@ metadata:
   skill-id: ENT-CS-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # churn-prevention
 
 ## Especialista e contexto

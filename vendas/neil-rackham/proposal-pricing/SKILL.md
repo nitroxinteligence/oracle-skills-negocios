@@ -8,7 +8,6 @@ metadata:
   skill-id: VEN-FEC-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # proposal-pricing
 
 ## Especialista e contexto

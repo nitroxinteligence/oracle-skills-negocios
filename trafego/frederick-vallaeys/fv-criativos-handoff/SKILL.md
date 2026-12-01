@@ -10,7 +10,6 @@ metadata:
   autoria: "engenharia original; inspiração conceitual atribuída"
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # Criativos — passagem entre conteúdo, vídeo e mídia
 
 ## Entrada

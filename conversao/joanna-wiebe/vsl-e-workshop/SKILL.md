@@ -8,7 +8,6 @@ metadata:
   skill-id: CNV-COP-03
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # vsl-e-workshop
 
 ## Especialista e contexto

@@ -8,7 +8,6 @@ metadata:
   skill-id: TRF-CON-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # social
 
 ## Especialista e contexto

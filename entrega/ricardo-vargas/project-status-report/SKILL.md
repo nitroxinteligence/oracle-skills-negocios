@@ -8,7 +8,6 @@ metadata:
   skill-id: ENT-PRJ-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # project-status-report
 
 ## Especialista e contexto

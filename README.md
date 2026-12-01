@@ -2,7 +2,7 @@
 
 Pacote público de skills do Oracle otimizado para instalação direta no agentes.chat, Codex, Claude Code e Antigravity.
 
-- Total de skills: **101**
+- Total de skills: **112**
 - Cada pasta de skill é autocontida (inclui `SKILL.md` com nome legível, scripts, referências, perfis e assets).
 
 ## Skills incluídas
@@ -17,6 +17,8 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **video-entrevista** (conteudo/criacao-de-video): `conteudo/criacao-de-video/video-entrevista`
 - **video-orquestracao** (conteudo/criacao-de-video): `conteudo/criacao-de-video/video-orquestracao`
 - **video-revisao-exportacao** (conteudo/criacao-de-video): `conteudo/criacao-de-video/video-revisao-exportacao`
+- **criativos-em-video-movimento-ganchos-angulos** (conteudo/criativos-em-video): `conteudo/criativos-em-video/criativos-em-video-movimento-ganchos-angulos`
+- **davi-ribas** (conteudo/davi-ribas): `conteudo/davi-ribas/davi-ribas`
 - **gary-auditoria-instagram** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-auditoria-instagram`
 - **gary-auditoria-linkedin** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-auditoria-linkedin`
 - **gary-auditoria-tiktok** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-auditoria-tiktok`
@@ -51,6 +53,8 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **gary-x-video** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-x-video`
 - **gary-youtube-longo** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-youtube-longo`
 - **gary-youtube-shorts** (conteudo/gary-vaynerchuk): `conteudo/gary-vaynerchuk/gary-youtube-shorts`
+- **patrick-hanlon** (conteudo/patrick-hanlon): `conteudo/patrick-hanlon/patrick-hanlon`
+- **social-media** (conteudo/social-media): `conteudo/social-media/social-media`
 - **copy-editing-conversao** (conversao/joanna-wiebe): `conversao/joanna-wiebe/copy-editing`
 - **copywriting-conversao** (conversao/joanna-wiebe): `conversao/joanna-wiebe/copywriting`
 - **vsl-e-workshop** (conversao/joanna-wiebe): `conversao/joanna-wiebe/vsl-e-workshop`
@@ -76,6 +80,12 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **monetizacao-e-escada-de-valor** (oferta/madhavan-ramanujam): `oferta/madhavan-ramanujam/monetizacao-e-escada-de-valor`
 - **paywalls-oferta** (oferta/madhavan-ramanujam): `oferta/madhavan-ramanujam/paywalls`
 - **pricing-oferta** (oferta/madhavan-ramanujam): `oferta/madhavan-ramanujam/pricing`
+- **agent-reach** (pesquisa/deep-research): `pesquisa/deep-research/agent-reach`
+- **research-add-fields** (pesquisa/deep-research): `pesquisa/deep-research/research-add-fields`
+- **research-add-items** (pesquisa/deep-research): `pesquisa/deep-research/research-add-items`
+- **research-deep** (pesquisa/deep-research): `pesquisa/deep-research/research-deep`
+- **research-report** (pesquisa/deep-research): `pesquisa/deep-research/research-report`
+- **research-pesquisa** (pesquisa/deep-research): `pesquisa/deep-research/research`
 - **i-have-adhd** (sistemas/assistente-de-produtividade): `sistemas/assistente-de-produtividade/i-have-adhd`
 - **delegation** (sistemas/laszlo-bock): `sistemas/laszlo-bock/delegation`
 - **hiring** (sistemas/laszlo-bock): `sistemas/laszlo-bock/hiring`
@@ -84,6 +94,7 @@ Pacote público de skills do Oracle otimizado para instalação direta no agente
 - **weekly-review** (sistemas/paulo-caroli): `sistemas/paulo-caroli/weekly-review`
 - **ai-workflow-designer** (sistemas/tiago-forte): `sistemas/tiago-forte/ai-workflow-designer`
 - **governanca-second-brain** (sistemas/tiago-forte): `sistemas/tiago-forte/governanca-second-brain`
+- **tom-youngs** (sistemas/tom-youngs): `sistemas/tom-youngs/tom-youngs`
 - **content-strategy-trafego** (trafego/ann-handley): `trafego/ann-handley/content-strategy`
 - **social-trafego** (trafego/ann-handley): `trafego/ann-handley/social`
 - **video-trafego** (trafego/ann-handley): `trafego/ann-handley/video`

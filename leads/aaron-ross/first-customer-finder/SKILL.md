@@ -8,7 +8,6 @@ metadata:
   skill-id: LEA-CAP-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # first-customer-finder
 
 ## Especialista e contexto

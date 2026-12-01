@@ -8,7 +8,6 @@ metadata:
   skill-id: CNV-FUN-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # cro
 
 ## Especialista e contexto

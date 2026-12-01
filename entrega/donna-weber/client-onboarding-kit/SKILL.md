@@ -8,7 +8,6 @@ metadata:
   skill-id: ENT-ONB-02
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # client-onboarding-kit
 
 ## Especialista e contexto

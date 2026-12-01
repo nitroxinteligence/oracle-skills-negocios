@@ -8,7 +8,6 @@ metadata:
   skill-id: LEA-CAP-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # prospecting
 
 ## Especialista e contexto

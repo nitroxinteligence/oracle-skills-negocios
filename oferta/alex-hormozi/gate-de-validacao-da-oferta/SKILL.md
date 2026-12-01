@@ -8,7 +8,6 @@ metadata:
   skill-id: OFE-EST-03
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # gate-de-validacao-da-oferta
 
 ## Especialista e contexto

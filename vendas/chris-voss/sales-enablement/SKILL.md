@@ -8,7 +8,6 @@ metadata:
   skill-id: VEN-NEG-01
 ---
 
-<!-- Modified for Oracle distribution: skill name adapted for host discovery; upstream notices retained. -->
 # sales-enablement
 
 ## Especialista e contexto
